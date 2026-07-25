@@ -61,8 +61,7 @@ export default function Hero() {
         className="text-stone-400 max-w-xl mb-8"
       >
         My passion lies in crafting elegant, straightforward digital
-        experiences. It's a love for simplicity, pure and simple — I build
-        across React, Tailwind, Node.js, Express and MongoDB.
+        experiences. It's a love for simplicity, pure and simple.
       </motion.p>
 
       <motion.div
