@@ -5,27 +5,98 @@ import { ArrowUpRight, ImageOff, Sparkles } from "lucide-react";
 // ---- EDIT THIS DATA WITH YOUR REAL PROJECTS ----
 
 const webProjects = [
-  { title: "ciklX", tag: "Creative Agency", image: "/work/ciklx.png", url: "" },
-  { title: "RKL Group", tag: "Corporate Gifting", image: "/work/rkl.png", url: "" },
-  { title: "Shadow Eats", tag: "Menu Engineering", image: "/work/shadoweats.png", url: "" },
-  { title: "Apna Crusher", tag: "Construction Marketplace", image: "/work/apnacrusher.png", url: "" },
-  { title: "Personal Portfolio", tag: "MERN Developer Portfolio", image: "/work/portfolio.png", url: "" },
-  { title: "FranchiseEats", tag: "Dashboard", image: "/work/franchiseeats.png", url: "" },
-  { title: "Arun — Video Editor", tag: "Editor Portfolio", image: "/work/arun.png", url: "" },
+  {
+    title: "Website Design",
+    tag: "Polariod's",
+    image: "pic1.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-3720&t=B5H3TKrN2l7sU5F0-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: "Website Design",
+    tag: "Hubble Meet",
+    image: "pic2.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-2440&t=B5H3TKrN2l7sU5F0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: "Website Design",
+    tag: "Shri City",
+    image: "pic3.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-8090&t=B5H3TKrN2l7sU5F0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: "Website Design",
+    tag: "House of Cuttie",
+    image: "pic4.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-3342&t=B5H3TKrN2l7sU5F0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: "Website Design",
+    tag: "SuperBliz",
+    image: "pic5.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-5314&t=B5H3TKrN2l7sU5F0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: "Website Design",
+    tag: "Cyrli amarchand mangaldas",
+    image: "pic6.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-2935&t=B5H3TKrN2l7sU5F0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: "Website Design",
+    tag: "Gita By Hanuman",
+    image: "pic7.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-8928&t=B5H3TKrN2l7sU5F0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
 ];
 
 const appProjects = [
-  { title: "Food Delivery App", tag: "MERN + Razorpay + Socket.io", year: "2026", image: "/work/food-app.png", url: "" },
-  { title: "Client Mobile UI", tag: "App Concept", year: "2025", image: "/work/app-ui.png", url: "" },
+  {
+    title: "Food Delivery App",
+    tag: "MERN + Razorpay + Socket.io",
+    year: "2026",
+    image: "/work/food-app.png",
+    url: "",
+  },
+  {
+    title: "Client Mobile UI",
+    tag: "App Concept",
+    year: "2025",
+    image: "/work/app-ui.png",
+    url: "",
+  },
 ];
 
 const socialProjects = [];
 
 const magazineProjects = [
-  { title: "Design Magazine Vol.1", tag: "Editorial", year: "2026", image: "/work/mag1.png", url: "" },
-  { title: "Design Magazine Vol.2", tag: "Editorial", year: "2026", image: "/work/mag2.png", url: "" },
-  { title: "Design Magazine Vol.3", tag: "Editorial", year: "2025", image: "/work/mag3.png", url: "" },
-  { title: "Design Magazine Vol.4", tag: "Editorial", year: "2025", image: "/work/mag4.png", url: "" },
+  {
+    title: " Magazine ",
+    tag: "Travel",
+    year: "2026",
+    image: "magazine1.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-15022&t=B5H3TKrN2l7sU5F0-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: " Magazine ",
+    tag: "Love Magazine",
+    year: "2026",
+    image: "magazine2.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-15055&t=B5H3TKrN2l7sU5F0-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: " Magazine ",
+    tag: "Story Magazine",
+    year: "2026",
+    image: "magazine3.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-15046&t=B5H3TKrN2l7sU5F0-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
+  {
+    title: " Magazine ",
+    tag: "Personal Magazine",
+    year: "2026",
+    image: "magazine4.png",
+    url: "https://www.figma.com/proto/3ERmAiizngpvrmIbdHJKfy/Portfolio-Design?node-id=1-15033&t=B5H3TKrN2l7sU5F0-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2014",
+  },
 ];
 
 const tabs = [
@@ -37,7 +108,9 @@ const tabs = [
 
 function ImagePlaceholder({ className }) {
   return (
-    <div className={`flex items-center justify-center bg-white/[0.03] ${className}`}>
+    <div
+      className={`flex items-center justify-center bg-white/[0.03] ${className}`}
+    >
       <ImageOff size={28} className="text-white/15" />
     </div>
   );
@@ -73,7 +146,10 @@ function WebCard({ project, index }) {
       />
       <div className="flex items-center justify-between p-5">
         <div>
-          <h4 className="text-white text-lg" style={{ fontFamily: "'Quicksand', sans-serif" }}>
+          <h4
+            className="text-white text-lg"
+            style={{ fontFamily: "'Quicksand', sans-serif" }}
+          >
             {project.title}
           </h4>
           <p className="text-stone-500 text-xs mt-1">{project.tag}</p>
@@ -121,14 +197,14 @@ function InfoCard({ project, index, variant }) {
           {project.title}
         </h4>
         <p className="text-stone-400 text-sm leading-relaxed max-w-md mb-4">
-          A closer look at the thinking, structure and visual language behind
-          this project — built with attention to detail from first sketch to
-          final delivery.
+          It is a long established fact that a reader will be distracted by the
+          readable content of a page when looking at its layout. The point of
+          using Lorem Ipsum is that it has
         </p>
         <button
           onClick={() => project.url && window.open(project.url, "_blank")}
           disabled={!project.url}
-          className="w-11 h-11 rounded-full bg-white flex items-center justify-center transition-transform duration-300 hover:rotate-45 disabled:opacity-30 disabled:cursor-not-allowed"
+          className="w-11 h-11 rounded-full bg-white cursor-pointer flex items-center justify-center transition-transform duration-300 hover:rotate-45  "
         >
           <ArrowUpRight size={18} className="text-black" />
         </button>
@@ -199,7 +275,12 @@ export default function Work() {
           ) : (
             <div className="flex flex-col gap-6">
               {activeTab.data.map((p, i) => (
-                <InfoCard key={p.title} project={p} index={i} variant={active} />
+                <InfoCard
+                  key={p.title}
+                  project={p}
+                  index={i}
+                  variant={active}
+                />
               ))}
             </div>
           )}
