@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Home, ListTree, Layers, FileText, Tag, MessageSquare, Mail } from "lucide-react";
+import { Home, ListTree, Layers, FileText, Tag, Mail } from "lucide-react";
 
 const navItems = [
   { key: "intro", icon: Home },
@@ -7,7 +7,6 @@ const navItems = [
   { key: "services", icon: Layers },
   { key: "experience", icon: FileText },
   { key: "work", icon: Tag },
-  { key: "reviews", icon: MessageSquare },
   { key: "contact", icon: Mail },
 ];
 
